@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drainage Awareness Program - Parañaque City</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #023e8a;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav button {
+            background-color: white;
+            color: #023e8a;
+            border: none;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 20px;
+            display: none;
+        }
+
+        .active {
+            display: block;
+        }
+
+        footer {
+            background-color: #0077b6;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        .hero {
+            background-color: #90e0ef;
+            padding: 40px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Drainage Awareness Program</h1>
+    <h2>Parañaque City</h2>
+</header>
+
+<nav>
+    <button onclick="showHome()">Home</button>
+    <button onclick="showDetails()">Causes, Effects & Solutions</button>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home" class="active">
+    <div class="hero">
+        <h2>Protecting Parañaque from Flooding</h2>
+        <p>Clean drainage systems save lives and communities.</p>
+    </div>
+
+    <h3>About the Program</h3>
+    <p>
+        Parañaque City experiences frequent flooding especially during heavy rainfall 
+        and typhoon season. Many areas suffer due to clogged drainage systems and 
+        improper waste disposal. This awareness program aims to educate residents 
+        about the importance of keeping canals and drainage systems clean.
+    </p>
+
+    <h3>Educational Video</h3>
+    <iframe width="100%" height="315"
+        src="https://www.youtube.com/embed/Zw4cM9KXrDA"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<!-- DETAILS PAGE -->
+<section id="details">
+    <h2>Causes of Drainage Problems in Parañaque</h2>
+    <ul>
+        <li>Improper disposal of garbage in streets and canals</li>
+        <li>Plastic waste blocking drainage systems</li>
+        <li>Lack of regular maintenance of waterways</li>
+        <li>Rapid urban development reducing natural water absorption</li>
+    </ul>
+
+    <h2>Effects on the Community</h2>
+    <ul>
+        <li>Flooding in low-lying barangays</li>
+        <li>Spread of water-borne diseases</li>
+        <li>Damage to homes, vehicles, and infrastructure</li>
+        <li>Traffic congestion during heavy rains</li>
+    </ul>
+
+    <h2>Implementations and Actions</h2>
+    <ul>
+        <li>Regular clean-up drives in barangays</li>
+        <li>Strict implementation of waste segregation</li>
+        <li>Community education campaigns</li>
+        <li>Improvement and repair of drainage infrastructure</li>
+        <li>Encouraging residents to report clogged canals</li>
+    </ul>
+
+    <button onclick="joinMovement()">Join the Movement</button>
+    <p id="message"></p>
+</section>
+
+<footer>
+    <p>Presented by: John Michael Catana</p>
+</footer>
+
+<script>
+    function showHome() {
+        document.getElementById("home").classList.add("active");
+        document.getElementById("details").classList.remove("active");
+    }
+
+    function showDetails() {
+        document.getElementById("details").classList.add("active");
+        document.getElementById("home").classList.remove("active");
+    }
+
+    function joinMovement() {
+        document.getElementById("message").innerHTML =
+        "Thank you for supporting a cleaner and flood-free Parañaque City!";
+    }
+</script>
+
+</body>
+</html>
